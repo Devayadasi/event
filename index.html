@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EventEase 🎉</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>EventEase 🎉</h1>
+    <p> For Events – Book verified event planners & services easily</p>
+  </header>
+
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#food">Food Order</a>
+  </nav>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="card">
+      <h3>Photographer</h3>
+      <p>Premium Package – ₹5000/day</p>
+      <button onclick="bookService('Photographer')">Book Now</button>
+    </div>
+    <div class="card">
+      <h3>Cook</h3>
+      <p>Budget Package – ₹800/day</p>
+      <button onclick="bookService('Cook')">Book Now</button>
+    </div>
+    <div class="card">
+      <h3>Decorator</h3>
+      <p>Mid Package – ₹3000/day</p>
+      <button onclick="bookService('Decorator')">Book Now</button>
+    </div>
+  </section>
+
+  <section id="food">
+    <h2>Food Order</h2>
+    <p>Enter number of guests:</p>
+    <input type="number" id="guests" placeholder="e.g. 50">
+    <button onclick="calculateFood()">Calculate Price</button>
+    <p id="foodResult"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 EventEase. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
